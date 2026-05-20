@@ -1,0 +1,142 @@
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: linear-gradient(
+    #F55716,
+    #ffafbd,
+    #ffc3a0,
+    #f9f586,
+    #a1c4fd,
+    #8D5AF2
+  );
+  background-size: 400% 400%;
+  animation: gradientMove 12s ease infinite;
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.toolbar button {
+  background: #4f46e5;
+  color: white;
+  transition: all 0.25s ease;
+  padding: 10px 18px;
+
+  /* 🥚 oval shape */
+  border-radius: 999px;
+
+  /* ✨ remove border look */
+  border: none;
+
+  /* 🌟 glow effect */
+  box-shadow: 0 0 10px rgba(79, 70, 229, 0.4);
+
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* 🌈 hover effect */
+.toolbar button:hover {
+  background: #8D5AF2;
+  transform: scale(1.08);
+
+  /* stronger glow */
+  box-shadow: 0 0 18px rgba(141, 90, 242, 0.7);
+}
+
+/* 🎯 click effect */
+.toolbar button:active {
+  transform: scale(0.95);
+  box-shadow: 0 0 8px rgba(141, 90, 242, 0.4);
+}
+
+    .container {
+      flex: 1;
+      display: flex;
+      overflow: hidden;
+    }
+
+    .sidebar {
+      width: 120px;
+      background: #8D5AF2;
+      padding: 8px;
+      overflow-y: auto;
+      box-shadow: 2px 0 10px rgba(0,0,0,0.05);
+    }
+
+    .sidebar h3 {
+      margin-bottom: 15px;
+      text-align: center;
+      color:white;
+    }
+
+    .sticker {
+      font-size: 20px;
+      text-align: center;
+      padding: 10px;
+      margin-bottom: 10px;
+      border-radius: 12px;
+      background: #FAF220;
+      cursor: grab;
+      transition: 0.2s;
+    }
+
+    .sticker:hover {
+      background: #F55716;
+      transform: scale(1.00);
+    }
+
+    .canvas-container {
+      flex: 2rem;
+      position: relative;
+      background:#1DC9B3;
+      display:flex;
+      justify-content: center;
+      align-items: center;
+
+    }
+
+    canvas {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+      cursor: crosshair;
+    }
+
+    .floating-sticker {
+      position: absolute;
+      font-size: 50px;
+      cursor: move;
+      user-select: none;
+    }
+
+    .active-tool {
+      background: #10b981 !important;
+    }
+
+    @media (max-width: 768px) {
+      .sidebar {
+        width: 90px;
+      }
+
+      .sticker {
+        font-size: 30px;
+      }
+
+      canvas {
+        width: 100%;
+        height:60%;
+      }
+    }
+
+    
+
